@@ -39,6 +39,22 @@ Date: 29.11.2026
 
 
 
+Explanation for №14:
+
+"user1" is a substring, so it also matches user10–user19 and the ERROR and WARN lines for user1 match too
+
+
+
+Explanation for №20:
+
+run 1 exit code: 1 - files were copied
+
+run 2 exit code: 1 - new file was copied
+
+run 3 exit code: 2 - deleted file was in the backup so the mirror removed it
+
+run 4 exit code: 0 - folders were identical, no changes took place
+
 
 
 ## What did  not work the first time:
@@ -53,5 +69,5 @@ On the first run during 4th challenge overwrote the output-all-challenges.txt fi
 
 evidence/screenshots - screenshots of the solutions and outputs of all challenges
 
-evidence/output-all-challenges - 
+evidence/output-all-challenges - commands output for each challenge
 
