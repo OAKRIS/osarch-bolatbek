@@ -1,0 +1,152 @@
+===== #01 ===== 
+C:\Users\bolat\osarch-bolatbek\labs\lab07-cli-dojo
+===== #02 ===== 
+desktop-7ppnpk6\bolat
+DESKTOP-7PPNPK6
+===== #03 ===== 
+backup
+logs
+scores.txt
+===== #04 ===== 
+dojo started
+14:16:19,88
+===== #05 ===== 
+ C:\Windows\System32\PING.EXE
+===== #06 ===== 
+   IPv4-адрес. . . . . . . . . . . . : 192.168.247.1
+   IPv4-адрес. . . . . . . . . . . . : 192.168.254.1
+   IPv4-адрес. . . . . . . . . . . . : 192.168.1.18
+===== #07 ===== 
+---------- C:\DOJO\PROCS.TXT: 212
+===== #08 ===== 
+Notepad.exe                   3880 Console                    8   130 484 КБ
+Notepad.exe                  13268 Console                    8    17 896 КБ
+Успешно: Процесс, с идентификатором 13268, успешно завершен.
+===== #09 ===== 
+ERROR disk quota exceeded for user1 
+ERROR disk quota exceeded for user2 
+ERROR disk quota exceeded for user3 
+ERROR disk quota exceeded for user4 
+ERROR disk quota exceeded for user5 
+ERROR disk quota exceeded for user6 
+ERROR disk quota exceeded for user7 
+===== #10 ===== 
+11
+===== #11 ===== 
+Том в устройстве C не имеет метки.
+ Серийный номер тома: 127B-6B33
+
+ Содержимое папки C:\dojo\logs
+
+28.11.2026  18:45             1 071 app.log
+               1 файлов          1 071 байт
+
+ Содержимое папки C:\dojo\backup
+
+29.11.2026  14:27    <DIR>          .
+29.11.2026  14:20    <DIR>          ..
+28.11.2026  18:45             1 071 app.log
+               1 файлов          1 071 байт
+               2 папок  677 758 124 032 байт свободно
+
+===== #12 ===== 
+Не удается найти указанный файл.
+Ошибка во время обработки: dir.
+Не удается найти указанный файл.
+Ошибка во время обработки: C:\nothing-here.
+===== #13 ===== 
+gateway OK 
+===== #14 ===== 
+1:INFO user1 login ok 
+10:INFO user10 login ok 
+11:INFO user11 login ok 
+12:INFO user12 login ok 
+13:INFO user13 login ok 
+14:INFO user14 login ok 
+15:INFO user15 login ok 
+16:INFO user16 login ok 
+17:INFO user17 login ok 
+18:INFO user18 login ok 
+19:INFO user19 login ok 
+31:ERROR disk quota exceeded for user1 
+38:WARN slow response for user1 
+===== #15 ===== 
+95 aidos
+88 dana
+79 timur
+72 zarina
+61 bekzat
+===== #16 ===== 
+
+Имя образа                     PID Имя сессии          № сеанса       Память
+========================= ======== ================ =========== ============
+Memory Compression            2680 Services                   0   116 308 КБ
+MsMpEng.exe                   6996 Services                   0   188 632 КБ
+dwm.exe                      10280 Console                    8   451 764 КБ
+NVDisplay.Container.exe       4980 Console                    8   158 712 КБ
+sihost.exe                    3664 Console                    8    52 136 КБ
+explorer.exe                  3888 Console                    8   507 156 КБ
+ShellHost.exe                14136 Console                    8    51 228 КБ
+SearchHost.exe               18144 Console                    8   139 700 КБ
+StartMenuExperienceHost.e    15204 Console                    8   177 648 КБ
+RuntimeBroker.exe             7436 Console                    8    67 056 КБ
+WidgetBoard.exe               2724 Console                    8   112 412 КБ
+ShellExperienceHost.exe      13980 Console                    8    81 200 КБ
+msedgewebview2.exe            5184 Console                    8   128 484 КБ
+msedgewebview2.exe            6204 Console                    8    75 460 КБ
+LockApp.exe                  12332 Console                    8   120 300 КБ
+msedgewebview2.exe           10888 Console                    8   137 428 КБ
+MicrosoftStartFeedProvide     8124 Console                    8    51 708 КБ
+OneDrive.exe                 13232 Console                    8   119 500 КБ
+chrome.exe                   15796 Console                    8   347 992 КБ
+chrome.exe                   10248 Console                    8   138 768 КБ
+chrome.exe                    4020 Console                    8    55 508 КБ
+copilotapp.exe               19300 Console                    8    64 484 КБ
+copilotapphost.exe            2776 Console                    8   150 868 КБ
+chrome.exe                   16276 Console                    8   111 564 КБ
+chrome.exe                   15564 Console                    8   216 352 КБ
+WindowsTerminal.exe           5000 Console                    8   108 364 КБ
+chrome.exe                   16976 Console                    8    64 916 КБ
+chrome.exe                    2828 Console                    8   484 332 КБ
+chrome.exe                   17112 Console                    8    53 840 КБ
+chrome.exe                   16520 Console                    8   268 704 КБ
+chrome.exe                    6372 Console                    8    62 660 КБ
+Notepad.exe                   3880 Console                    8   121 548 КБ
+chrome.exe                    4808 Console                    8   185 572 КБ
+chrome.exe                    1992 Console                    8    59 668 КБ
+OneDrive.Sync.Service.exe    17060 Console                    8    93 500 КБ
+===== #17 ===== 
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       1392
+  TCP    [::]:135               [::]:0                 LISTENING       1392
+Имя образа                     PID Имя сессии          № сеанса       Память
+
+========================= ======== ================ =========== ============
+svchost.exe                   1392 Services                   0    16 464 КБ
+
+===== #18 ===== 
+Обмен пакетами с dojo.test [127.0.0.1] с 32 байтами данных:
+Ответ от 127.0.0.1: число байт=32 время<1мс TTL=128
+
+Статистика Ping для 127.0.0.1:
+    Пакетов: отправлено = 1, получено = 1, потеряно = 0
+    (0% потерь)
+Приблизительное время приема-передачи в мс:
+    Минимальное = 0мсек, Максимальное = 0 мсек, Среднее = 0 мсек
+При проверке связи не удалось обнаружить узел dojo.test.
+Проверьте имя узла и повторите попытку.
+
+===== #19 ===== 
+C:\dojo\errors.txt 146 
+C:\dojo\hosts.tmp 824 
+C:\dojo\notes.txt 28 
+C:\dojo\procs.txt 16460 
+C:\dojo\robocopy.log 4723 
+C:\dojo\scores.txt 51 
+C:\dojo\backup\app.log 1071 
+C:\dojo\backup\logs\app.log 1071 
+C:\dojo\logs\app.log 1071 
+===== #20 ===== 
+run 1 exit code: 1
+run 2 exit code: 1
+run 3 exit code: 2
+run 4 exit code: 0
