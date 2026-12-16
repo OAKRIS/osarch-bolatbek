@@ -17,7 +17,7 @@
 |ip neigh|neighbor entries on the subnet|10.99.99.1...failed|nothing answered 10.99.99.1|
 |sudo nano /etc/netplan/01-netcfg.yaml (replaced static settings with dhcp4: true) + ip addr + ping -c 4 8.8.8.8|a 192.168.254.x address and replies|address still 10.99.99.50, 100% packet loss|editing the file did not change the running network, need to check the change was saved and applied|
 |sudo cat /etc/netplan/01-netcfg.yaml + sudo netplan apply|changes applied|-|-|
-|ip addr<br />ping -c 4 8.8.8.8|a 192.168.254.x address and replies|yes, 192.168.254.130<br />0% packet loss|confirmation that the fix worked|
+|ip addr<br />ping -c 4 8.8.8.8|a 192.168.254.x address and replies|yes, 192.168.254.130<br />0% packet loss|confirmation that the fix worked (reboot survived)|
 
 
 

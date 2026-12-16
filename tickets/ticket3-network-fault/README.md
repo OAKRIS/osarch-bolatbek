@@ -84,9 +84,9 @@ tickets/ticket3-network-fault/transcript-linux.md — bash diagnostics steps
 
 tickets/ticket3-network-fault/explanation.md — three sentence explanations for madina
 
-tickets/ticket3-network-fault/evidence/ — OSArch\_Tickets\_EN.pdf did not state what evidence is supposed to go in the folder
+tickets/ticket3-network-fault/evidence/ — screenshot evidence of the vms before and after the fix
 
 ## 5\. What I would do differently
 
-next time id at least grab a quick screenshot of what I saw even though the pdf doesnt spell out what goes in evidence folder, because leaving it empty seems suspicious and I kind of regret not saving anything to back up my steps
+take full screenshots of the Linux before fix, as all screenshots i took in the moment are poorly cropped. 
 
